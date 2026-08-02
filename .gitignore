@@ -1,0 +1,115 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and Project Settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python Virtual Environments
+.venv
+.venv1
+venv/
+env/
+ENV/
+
+# Large Medical Datasets & MRI Volumes
+data/
+*.nii
+*.nii.gz
+*.mhd
+*.raw
+
+# Excluded Folders & Thesis Documents
+Licenta_Sirbu_Mihai_Alexandru_342A1.pdf
+*.pdf
+figures/
+src/
+nnUNet/
+docs/
+notebooks/
+requirements.txt
+draw_unetpp_diagram.py
+unetpp_3d_cbam_architecture.png
+licenta/Bibliografie/
+licenta/SKILL.md
+licenta/imagini licenta/planuri_ortogonale_2d.png
+licenta/imagini licenta/reconstructie_multiplanara_3d.png
+
+# Non-core scripts & temp tools in licenta
+licenta/create_presentation.py
+licenta/extract_bibliography.py
+licenta/generate_index.py
+licenta/generate_js_presentation.js
+licenta/get_lines.py
+licenta/read_docx.py
+licenta/search_docx.py
+licenta/test_diagram.py
+licenta/combine_images.py
+licenta/draw_2d_grid.py
+licenta/draw_2d_planes.py
+licenta/draw_3d_mpr.py
+licenta/draw_3d_multi_mpr.py
+licenta/draw_3d_stacks.py
+licenta/draw_3d_volume.py
+licenta/draw_architecture.py
+licenta/draw_fig3_1.py
+licenta/draw_slices_stack.py
+licenta/draw_stacked_3d.py
+licenta/index.html
+licenta/package.json
+licenta/package-lock.json
+licenta/node_modules/
+licenta/Prezentare_*.pptx
+licenta/*.docx
+
+# Training Outputs, Checkpoints & Model Weights
+*.pth
+*.pt
+*.ckpt
+rezultate_final/
+rezultate_multiphase/
+rezultate_v2/
+rezultate_v6/
+rezultate_v8/
+rezultate_v9/
+pred_segmentations_*/
+
+# Scratch & Temporary Image Dumps
+scratch/
+scratch_*.png
+temp_*.png
+licenta/scratch/
+scratch_*.txt
+style_check_results.txt
+search_results.txt
+licenta_text.txt
+bibliografie_text.txt
+licenta/licenta_text.txt
+licenta/bibliografie_text.txt
+licenta/style_check_results.txt
+licenta/search_results.txt
+licenta/scratch_*.txt
+
+# C extensions & Packaging
+*.so
+build/
+dist/
+downloads/
+*.egg-info/
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.cache
+.pytest_cache/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints
+
+# Logs
+*.log
